@@ -2,35 +2,35 @@ about:
   description: "The Ruby Programming Language"
   license: NOASSERTION
   homepage: https://www.ruby-lang.org/
-  head: 99ca82e
+  head: 9750d14
   archived: false
   latestVersion: "v4.0.10"
   latestRelease: "v4.0.10"
   latestPrerelease: "v4.1.0-preview1"
-  collectedAt: 2026-12-01T16:16:30Z
+  collectedAt: 2026-12-02T22:55:20Z
 timeline:
   created: 2010-02-27
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 2026-11-18
   lastRelease: 2026-11-18
   lastPrerelease: 2026-10-12
 popularity:
-  star: 23882
-  watcher: 1042
-  fork: 5714
+  star: 23888
+  watcher: 1046
+  fork: 5718
   release: 90
   contributor: 1179
-  pullRequest: 20293
+  pullRequest: 20374
   issue: 0
 language:
-  Ruby: 35858865
-  C: 18528065
-  Rust: 5187263
-  C++: 1597724
-  Yacc: 531649
-  HTML: 222235
-  Makefile: 212830
-  M4: 200626
+  Ruby: 35933653
+  C: 18573995
+  Rust: 5204933
+  C++: 1598176
+  Yacc: 532346
+  HTML: 222405
+  Makefile: 212860
+  M4: 200811
   Roff: 151817
   Go Template: 137194
   Python: 96614
@@ -45,91 +45,91 @@ language:
   Perl: 178
   sed: 103
   Dockerfile: 84
-totalBytes: 62847017
+totalBytes: 62986939
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 3
-    mergedPR: 479
-    openPR: 179
+    mergedPR: 506
+    openPR: 209
     closedIssue: 0
     openIssue: 0
-    commit: 1212
+    commit: 1319
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 8
-    mergedPR: 826
-    openPR: 230
+    mergedPR: 857
+    openPR: 266
     closedIssue: 0
     openIssue: 0
-    commit: 2542
+    commit: 2662
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 10
-    mergedPR: 1323
-    openPR: 283
+    mergedPR: 1354
+    openPR: 313
     closedIssue: 0
     openIssue: 0
-    commit: 4039
+    commit: 4168
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 13
-    mergedPR: 2485
-    openPR: 392
+    mergedPR: 2522
+    openPR: 423
     closedIssue: 0
     openIssue: 0
-    commit: 7166
+    commit: 7295
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 26
-    mergedPR: 3944
-    openPR: 469
+    mergedPR: 3981
+    openPR: 500
     closedIssue: 0
     openIssue: 0
-    commit: 10661
+    commit: 10790
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 44
-    mergedPR: 6603
-    openPR: 589
+    mergedPR: 6635
+    openPR: 620
     closedIssue: 0
     openIssue: 0
-    commit: 15709
+    commit: 15776
 total:
   release: 90
-  mergedPR: 14833
-  openPR: 881
+  mergedPR: 14876
+  openPR: 911
   closedIssue: 0
   openIssue: 0
-  commit: 104831
+  commit: 104936
 ---
 path: /home/runner/.x-repo/github.com/ruby/ruby
-collectedAt: 2026-12-01T16:21:00Z
+collectedAt: 2026-12-02T23:02:40Z
 loc:
   Ruby:
-    code: 1224961
-    comments: 76674
-    blanks: 204101
-    files: 7503
+    code: 1226692
+    comments: 76945
+    blanks: 204319
+    files: 7505
   C:
-    code: 368145
-    comments: 99172
-    blanks: 58578
+    code: 369262
+    comments: 99189
+    blanks: 58678
     files: 538
   Rust:
-    code: 116816
-    comments: 8374
-    blanks: 13707
+    code: 117129
+    comments: 8396
+    blanks: 13753
     files: 158
   CHeader:
-    code: 95248
-    comments: 33088
-    blanks: 8933
+    code: 95319
+    comments: 33089
+    blanks: 8936
     files: 487
   Happy:
-    code: 14815
+    code: 14824
     comments: 0
-    blanks: 1625
+    blanks: 1626
     files: 2
   Yaml:
     code: 9512
@@ -137,12 +137,12 @@ loc:
     blanks: 686
     files: 245
   RubyHtml:
-    code: 4915
+    code: 4916
     comments: 0
     blanks: 584
     files: 45
   Makefile:
-    code: 2731
+    code: 2732
     comments: 253
     blanks: 583
     files: 13
@@ -278,14 +278,14 @@ loc:
     files: 109
   Text:
     code: 0
-    comments: 18962
-    blanks: 4935
-    files: 1551
+    comments: 18982
+    blanks: 4937
+    files: 1553
 total:
-  code: 1850444
-  comments: 258466
-  blanks: 301145
-  files: 11212
+  code: 1853687
+  comments: 258819
+  blanks: 301517
+  files: 11216
 ---
 date: "2026-11-27T03:39:43Z"
 repo:
