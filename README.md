@@ -14,23 +14,23 @@ x install ruby
 
 ## Code insight
 
-Total: **1,851,964** lines of code across **8690** files in the top 5 languages.
+Total: **1,853,710** lines of code across **8690** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 1,227,000 | 76,969 | 204,359 | 7505 |
-| C | 369,500 | 99,206 | 58,710 | 538 |
-| Rust | 117,271 | 8,389 | 13,770 | 158 |
-| CHeader | 95,378 | 33,102 | 8,946 | 487 |
-| Happy | 14,824 | 0 | 1,626 | 2 |
+| Ruby | 1,227,766 | 76,994 | 204,443 | 7505 |
+| C | 369,933 | 99,331 | 58,756 | 538 |
+| Rust | 117,794 | 8,402 | 13,819 | 158 |
+| CHeader | 95,389 | 33,103 | 8,945 | 487 |
+| Happy | 14,825 | 0 | 1,626 | 2 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.4 / 10**
+Overall score: **7.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 10/28 approved changesets -- score normalized to 3
+- **Code-Review** (2/10) — Found 6/28 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -43,26 +43,45 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.10` (2026-11-18)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
-- **Stars**: 23,891 · **Forks**: 5,717 · **Open issues**: 0 · **Contributors**: 1,180
+- **Stars**: 23,896 · **Forks**: 5,720 · **Open issues**: 0 · **Contributors**: 1,180
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 14909 · **Open PRs**: 919 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 104995
+- **Releases**: 90 · **Merged PRs**: 14967 · **Open PRs**: 901 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105065
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 492 | 214 | 0 | 0 | 1396 |
-| last60d | 2026-10-05 | 8 | 870 | 272 | 0 | 0 | 2740 |
-| 90d | 2026-09-05 | 10 | 1368 | 320 | 0 | 0 | 4246 |
-| last180d | 2026-06-07 | 13 | 2543 | 431 | 0 | 0 | 7373 |
-| 360d | 2025-12-09 | 26 | 3991 | 507 | 0 | 0 | 10868 |
-| last720d | 2024-12-14 | 43 | 6646 | 628 | 0 | 0 | 15754 |
+| 30d | 2026-11-05 | 3 | 528 | 201 | 0 | 0 | 1486 |
+| last60d | 2026-10-06 | 8 | 911 | 259 | 0 | 0 | 2830 |
+| 90d | 2026-09-06 | 10 | 1418 | 307 | 0 | 0 | 4337 |
+| last180d | 2026-06-08 | 13 | 2589 | 417 | 0 | 0 | 7464 |
+| 360d | 2025-12-10 | 26 | 4033 | 490 | 0 | 0 | 10960 |
+| last720d | 2024-12-15 | 43 | 6701 | 610 | 0 | 0 | 15819 |
+
+## Distribution status
+
+Reported by **851** distros on [repology.org](https://repology.org/project/ruby). **57** are ✅ on the latest upstream release, **479** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.3.14` | ⚠️ outdated |
+| Debian 14 | `3.3.14` | ⚠️ outdated |
+| Debian 13 | `3.3.14` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.3.8` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.2.3` | ⚠️ outdated |
+| Arch | `3.4.13` | ⚠️ outdated |
+| Homebrew | `4.0.10` | ✅ latest |
+| Fedora rawhide | `4.0.10` | ✅ latest |
+| Nix unstable | `3.4.13` | 🪦 legacy |
+| Void | `3.4.13` | ⚠️ outdated |
+| Alpine edge | `4.0.10` | ✅ latest |
+| openSUSE Tumbleweed | `4.0.10` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +92,4 @@ Install metadata for ruby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:59:24Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:58:38Z._
