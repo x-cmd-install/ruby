@@ -14,14 +14,14 @@ x install ruby
 
 ## Code insight
 
-Total: **1,853,710** lines of code across **8690** files in the top 5 languages.
+Total: **1,854,692** lines of code across **8691** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 1,227,766 | 76,994 | 204,443 | 7505 |
-| C | 369,933 | 99,331 | 58,756 | 538 |
-| Rust | 117,794 | 8,402 | 13,819 | 158 |
-| CHeader | 95,389 | 33,103 | 8,945 | 487 |
+| Ruby | 1,228,425 | 77,031 | 204,529 | 7506 |
+| C | 370,168 | 99,438 | 58,777 | 538 |
+| Rust | 117,824 | 8,402 | 13,819 | 158 |
+| CHeader | 95,437 | 33,103 | 8,951 | 487 |
 | Happy | 14,825 | 0 | 1,626 | 2 |
 
 ## OpenSSF Scorecard
@@ -43,45 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.0.10` (2026-11-18)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 
 ## Popularity
 
-- **Stars**: 23,896 · **Forks**: 5,720 · **Open issues**: 0 · **Contributors**: 1,180
+- **Stars**: 23,899 · **Forks**: 5,719 · **Open issues**: 0 · **Contributors**: 1,181
 
 ## Totals (cumulative)
 
-- **Releases**: 90 · **Merged PRs**: 14967 · **Open PRs**: 901 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105065
+- **Releases**: 90 · **Merged PRs**: 14989 · **Open PRs**: 894 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105102
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 528 | 201 | 0 | 0 | 1486 |
-| last60d | 2026-10-06 | 8 | 911 | 259 | 0 | 0 | 2830 |
-| 90d | 2026-09-06 | 10 | 1418 | 307 | 0 | 0 | 4337 |
-| last180d | 2026-06-08 | 13 | 2589 | 417 | 0 | 0 | 7464 |
-| 360d | 2025-12-10 | 26 | 4033 | 490 | 0 | 0 | 10960 |
-| last720d | 2024-12-15 | 43 | 6701 | 610 | 0 | 0 | 15819 |
-
-## Distribution status
-
-Reported by **851** distros on [repology.org](https://repology.org/project/ruby). **57** are ✅ on the latest upstream release, **479** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.3.14` | ⚠️ outdated |
-| Debian 14 | `3.3.14` | ⚠️ outdated |
-| Debian 13 | `3.3.14` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.3.8` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.2.3` | ⚠️ outdated |
-| Arch | `3.4.13` | ⚠️ outdated |
-| Homebrew | `4.0.10` | ✅ latest |
-| Fedora rawhide | `4.0.10` | ✅ latest |
-| Nix unstable | `3.4.13` | 🪦 legacy |
-| Void | `3.4.13` | ⚠️ outdated |
-| Alpine edge | `4.0.10` | ✅ latest |
-| openSUSE Tumbleweed | `4.0.10` | ✅ latest |
+| 30d | 2026-11-06 | 3 | 533 | 194 | 0 | 0 | 1211 |
+| last60d | 2026-10-07 | 8 | 913 | 251 | 0 | 0 | 2434 |
+| 90d | 2026-09-07 | 10 | 1431 | 300 | 0 | 0 | 3950 |
+| last180d | 2026-06-09 | 13 | 2601 | 409 | 0 | 0 | 7246 |
+| 360d | 2025-12-11 | 26 | 4035 | 483 | 0 | 0 | 10771 |
+| last720d | 2024-12-16 | 43 | 6714 | 601 | 0 | 0 | 15842 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for ruby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:58:38Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:52:13Z._
