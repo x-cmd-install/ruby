@@ -14,15 +14,15 @@ x install ruby
 
 ## Code insight
 
-Total: **1,877,749** lines of code across **8699** files in the top 5 languages.
+Total: **1,891,537** lines of code across **8843** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 1,239,732 | 77,794 | 206,390 | 7511 |
-| C | 374,134 | 100,379 | 59,175 | 540 |
-| Rust | 123,359 | 8,578 | 14,197 | 158 |
-| CHeader | 97,330 | 33,250 | 9,033 | 488 |
-| Happy | 15,061 | 0 | 1,646 | 2 |
+| Ruby | 1,252,081 | 79,992 | 208,007 | 7651 |
+| C | 375,042 | 100,517 | 59,266 | 543 |
+| Rust | 123,710 | 8,591 | 14,206 | 158 |
+| CHeader | 97,365 | 33,255 | 9,036 | 488 |
+| Happy | 15,167 | 0 | 1,676 | 3 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v4.1.0-preview2` (2026-11-18)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 23,943 · **Forks**: 5,746 · **Open issues**: 0 · **Contributors**: 1,202
+- **Stars**: 23,943 · **Forks**: 5,747 · **Open issues**: 0 · **Contributors**: 1,204
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 15470 · **Open PRs**: 894 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 105981
+- **Releases**: 91 · **Merged PRs**: 15517 · **Open PRs**: 898 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 106056
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 736 | 178 | 0 | 0 | 1414 |
-| last60d | 2026-10-24 | 4 | 1180 | 256 | 0 | 0 | 2993 |
-| 90d | 2026-09-24 | 9 | 1600 | 301 | 0 | 0 | 4335 |
-| last180d | 2026-06-26 | 14 | 2859 | 402 | 0 | 0 | 7819 |
-| 360d | 2025-12-28 | 23 | 4301 | 482 | 0 | 0 | 11557 |
-| last720d | 2025-01-02 | 42 | 7071 | 605 | 0 | 0 | 16392 |
+| 30d | 2026-11-24 | 1 | 755 | 186 | 0 | 0 | 1496 |
+| last60d | 2026-10-25 | 4 | 1216 | 264 | 0 | 0 | 3076 |
+| 90d | 2026-09-25 | 9 | 1613 | 309 | 0 | 0 | 4418 |
+| last180d | 2026-06-27 | 14 | 2893 | 410 | 0 | 0 | 7902 |
+| 360d | 2025-12-29 | 23 | 4341 | 488 | 0 | 0 | 11640 |
+| last720d | 2025-01-03 | 42 | 7111 | 609 | 0 | 0 | 16439 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for ruby lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:11:52Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:16:07Z._
