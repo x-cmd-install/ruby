@@ -2,30 +2,30 @@ about:
   description: "The Ruby Programming Language"
   license: NOASSERTION
   homepage: https://www.ruby-lang.org/
-  head: 10f0360
+  head: e65fc07
   archived: false
   latestVersion: "v4.1.0"
   latestRelease: "v4.1.0"
   latestPrerelease: "v4.1.0-preview2"
-  collectedAt: 2027-01-01T06:59:45Z
+  collectedAt: 2027-01-02T06:28:42Z
 timeline:
   created: 2010-02-27
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-25
   lastRelease: 2026-12-25
   lastPrerelease: 2026-12-08
 popularity:
-  star: 23950
+  star: 23954
   watcher: 1064
-  fork: 5761
+  fork: 5766
   release: 92
   contributor: 1218
-  pullRequest: 21292
+  pullRequest: 21315
   issue: 0
 language:
-  Ruby: 37340428
-  C: 18788012
-  Rust: 5527595
+  Ruby: 37347270
+  C: 18790374
+  Rust: 5528103
   C++: 1686642
   Yacc: 547577
   HTML: 224197
@@ -45,81 +45,81 @@ language:
   Perl: 178
   sed: 103
   Dockerfile: 84
-totalBytes: 65038937
+totalBytes: 65048649
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
-    mergedPR: 666
-    openPR: 193
+    mergedPR: 648
+    openPR: 209
     closedIssue: 0
     openIssue: 0
-    commit: 1778
+    commit: 1795
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
-    mergedPR: 1256
-    openPR: 300
+    mergedPR: 1244
+    openPR: 316
     closedIssue: 0
     openIssue: 0
-    commit: 3484
+    commit: 3501
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 10
     mergedPR: 1615
-    openPR: 343
+    openPR: 361
     closedIssue: 0
     openIssue: 0
-    commit: 4816
+    commit: 4833
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 14
-    mergedPR: 2923
-    openPR: 437
+    mergedPR: 2903
+    openPR: 454
     closedIssue: 0
     openIssue: 0
-    commit: 8371
+    commit: 8388
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 24
-    mergedPR: 4444
-    openPR: 526
+    mergedPR: 4445
+    openPR: 543
     closedIssue: 0
     openIssue: 0
-    commit: 12302
+    commit: 12319
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 43
-    mergedPR: 7219
-    openPR: 644
+    mergedPR: 7218
+    openPR: 662
     closedIssue: 0
     openIssue: 0
-    commit: 16836
+    commit: 16844
 total:
   release: 92
-  mergedPR: 15663
-  openPR: 937
+  mergedPR: 15668
+  openPR: 955
   closedIssue: 0
   openIssue: 0
-  commit: 106610
+  commit: 106621
 ---
 path: /home/runner/.x-repo/github.com/ruby/ruby
-collectedAt: 2027-01-01T07:03:33Z
+collectedAt: 2027-01-02T06:35:40Z
 loc:
   Ruby:
-    code: 1258434
-    comments: 80643
-    blanks: 209433
+    code: 1258584
+    comments: 80648
+    blanks: 209450
     files: 7677
   C:
-    code: 372906
-    comments: 100475
+    code: 372924
+    comments: 100479
     blanks: 59240
     files: 545
   Rust:
-    code: 124514
-    comments: 8626
-    blanks: 14334
+    code: 124517
+    comments: 8628
+    blanks: 14335
     files: 159
   CHeader:
     code: 97467
@@ -282,9 +282,9 @@ loc:
     blanks: 4937
     files: 1554
 total:
-  code: 1899186
-  comments: 265704
-  blanks: 308220
+  code: 1899357
+  comments: 265715
+  blanks: 308238
   files: 11398
 ---
 date: "2027-01-01T03:40:38Z"
